@@ -3,7 +3,7 @@ module github.com/go-pogo/easytls
 go 1.21
 
 require (
-	github.com/go-pogo/errors v0.13.0-rc1
+	github.com/go-pogo/errors v0.13.0-rc2
 	github.com/stretchr/testify v1.12.1
 )
 
